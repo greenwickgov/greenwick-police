@@ -1,7 +1,13 @@
-# Greenwick Police
+# Greenwick Police document centre
 
-Browser-local report preparation workspace with PDF export. Hosted with GitHub Pages.
+GitHub Pages workspace for incident reports, offence reports, witness statements, traffic reports, supplementary reports, arrest and search warrant applications, existing warrant records, BOLOs, missing-person bulletins, operational alerts and public safety alerts.
 
-No report details are transmitted to a server. Optional local saving uses one browser storage slot; exported JSON drafts can be imported. The offence catalogue is a starter classification list, not verified Greenwick legislation. Add applicable Acts and sections manually.
+The responsive navy dashboard includes searchable offence categories, custom statutory references, catalogue JSON import/export, people and evidence registers, live preview and paginated A4 PDF downloads.
 
-PDF export uses bundled jsPDF (MIT license). Names outside the built-in PDF font character set are substituted in the PDF; the preview and JSON retain original text.
+Report data stays in the browser. Saving is optional and uses one local saved-report slot. Export JSON drafts to retain multiple documents. Catalogue entries are saved separately on this device. This is not a server-backed case management system or a mechanism for issuing warrants or broadcasting alerts.
+
+The expanded catalogue describes offences and incident classifications; it is not a verified list of enacted Greenwick legislation. Supply Greenwick's Acts and sections through catalogue management. Warrant applications are labelled APPLICATION ONLY; warrant records transcribe details from an existing signed original.
+
+PDF export uses bundled jsPDF (MIT license). Characters outside its built-in font character set are substituted in the PDF; previews and JSON preserve original text.
+
+Validation: dynamic templates, long multi-page PDF generation, warrant application labelling, draft save/load, catalogue entry and statute selection checked using jsdom and jsPDF.
